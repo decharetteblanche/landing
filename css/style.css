@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono&family=Outfit:wght@400;700&display=swap');
+
+@import url("components/container.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: #f5f2ee;
+    color: #2b2b2b;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    color: #8c7851;
+    margin-top: 100px;
+    text-align: center;
+    text-transform: uppercase;
+}

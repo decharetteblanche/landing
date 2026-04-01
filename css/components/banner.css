@@ -1,0 +1,25 @@
+.banner {
+    background-image: linear-gradient(rgba(43, 43, 43, 0.5), rgba(43, 43, 43, 0.3)), url(../../images/nomad.jpg);
+    color: white;
+    padding: 220px 0px;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+.banner h1 {
+    font-size: 64px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+}
+
+.banner h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 40px;
+    color: #e0dcd6;
+    letter-spacing: 0;
+    text-transform: none;
+}

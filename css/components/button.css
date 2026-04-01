@@ -1,0 +1,19 @@
+.btn-sand {
+    background-color: #d97706;
+    padding: 16px 36px;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    box-shadow: 0 4px 14px rgba(217, 119, 6, 0.3);
+}
+
+.btn-sand:hover {
+    background-color: #2b2b2b;
+    box-shadow: 0 6px 20px rgba(43, 43, 43, 0.4);
+    transform: translateY(-2px);
+}
